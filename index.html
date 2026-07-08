@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Resistance | A Fan Tribute to Money Heist</title>
+<meta name="description" content="An unofficial, fan-made cinematic tribute to La Casa de Papel (Money Heist). Original artwork, no official assets used.">
+<meta name="author" content="Fan Tribute Project">
+
+<!-- Open Graph -->
+<meta property="og:title" content="The Resistance | A Money Heist Fan Tribute">
+<meta property="og:description" content="An immersive, unofficial fan-made tribute experience inspired by La Casa de Papel.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/og-cover.svg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Resistance | A Money Heist Fan Tribute">
+<meta name="twitter:description" content="An immersive, unofficial fan-made tribute experience inspired by La Casa de Papel.">
+
+<link rel="canonical" href="https://example.com/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,wght@0,600;0,900;1,500;1,600&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "The Resistance - Money Heist Fan Tribute",
+  "description": "Unofficial fan-made tribute website inspired by La Casa de Papel.",
+  "genre": "Fan Tribute"
+}
+</script>
+</head>
+<body>
+
+<!-- Disclaimer bar -->
+<div class="disclaimer-bar" role="note">
+  UNOFFICIAL FAN-MADE TRIBUTE &mdash; not affiliated with, endorsed by, or produced by Netflix or the creators of La Casa de Papel. All original artwork.
+</div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+<!-- Loader -->
+<div id="loader" aria-hidden="true">
+  <svg class="loader-mask" viewBox="0 0 200 240" width="140">
+    <path class="mask-outline" d="M100 10 C40 10 15 55 15 110 C15 175 45 230 100 230 C155 230 185 175 185 110 C185 55 160 10 100 10 Z" />
+    <path class="mask-brow-l" d="M35 95 C55 78 75 78 85 92" />
+    <path class="mask-brow-r" d="M115 92 C125 78 145 78 165 95" />
+    <circle class="mask-eye-l" cx="60" cy="108" r="7"/>
+    <circle class="mask-eye-r" cx="140" cy="108" r="7"/>
+    <path class="mask-smile" d="M55 165 C75 195 125 195 145 165" />
+  </svg>
+  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+  <div class="loader-percent">0%</div>
+  <div class="loader-tag">BELLA CIAO</div>
+</div>
+
+<!-- Sound toggle -->
+<button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 9v6h4l5 5V4L8 9H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path class="wave" d="M16 8a6 6 0 0 1 0 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+</button>
+
+<!-- Back to top -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<!-- Nav -->
+<header class="site-nav">
+  <a href="#hero" class="nav-logo">LA RESISTENCIA</a>
+  <nav aria-label="Primary">
+    <a href="#story">Story</a>
+    <a href="#characters">Characters</a>
+    <a href="#plan">The Plan</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#map">Locations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="hero" class="hero graded-bg" data-parallax="0.25" style="background-image:url('https://images.pexels.com/photos/14866072/pexels-photo-14866072.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">A FAN TRIBUTE</p>
+    <h1 class="hero-title"><span>THE PLAN</span> WAS<br>NEVER TO WIN.<br><em>IT WAS NEVER TO LOSE.</em></h1>
+    <p class="hero-sub">An unofficial, cinematic tribute to eleven episodes, five years, and one idea that refused to die.</p>
+    <a href="#story" class="btn-magnetic" data-magnetic data-cursor="ENTER">Enter the Vault</a>
+  </div>
+  <div class="scroll-indicator" aria-hidden="true"><span></span>Scroll</div>
+</section>
+
+<!-- STORY TIMELINE -->
+<section id="story" class="story graded-bg" data-parallax="0.12" style="background-image:url('https://images.pexels.com/photos/19882101/pexels-photo-19882101.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="section-head">
+    <p class="eyebrow">01 / THE STORY</p>
+    <h2>A Plan Five Years in the Making</h2>
+  </div>
+  <div class="timeline-track">
+    <div class="timeline-line" aria-hidden="true"></div>
+    <div class="timeline-item">
+      <span class="tl-year">Y1</span>
+      <h3>The Professor's Blueprint</h3>
+      <p>A quiet architect draws a plan on a corkboard: print money, not steal it. Eight strangers are recruited, each named after a city.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="tl-year">Y2</span>
+      <h3>The Royal Mint</h3>
+      <p>The crew takes 67 hostages and the world watches an eleven-day siege unfold live on every channel.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="tl-year">Y3</span>
+      <h3>The Escape</h3>
+      <p>Tunnels close, alliances fracture, and a red jumpsuit becomes a global symbol of resistance.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="tl-year">Y4</span>
+      <h3>The Bank of Spain</h3>
+      <p>A second job, bigger and more desperate, begins as a war of attrition against an entire nation.</p>
+    </div>
+    <div class="timeline-item">
+      <span class="tl-year">Y5</span>
+      <h3>Bella Ciao</h3>
+      <p>The final stand. Not every soldier makes it out — but the song does.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section id="characters" class="characters">
+  <div class="section-head">
+    <p class="eyebrow">02 / THE CREW</p>
+    <h2>Named After Cities, Loyal to No One but Each Other</h2>
+  </div>
+  <div class="char-grid">
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/33291052/pexels-photo-33291052.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#c41e2f"></div>
+      <div class="char-mono">01</div>
+      <h3>The Professor</h3>
+      <p class="char-role">The Architect</p>
+      <p class="char-desc">Ten steps ahead of everyone, always. Sees the whole board while others see one square.</p>
+    </article>
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/18117026/pexels-photo-18117026.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#d4af37"></div>
+      <div class="char-mono">02</div>
+      <h3>Tokyo</h3>
+      <p class="char-role">The Narrator</p>
+      <p class="char-desc">Runs toward danger before thinking twice. Tells the story because she lived to tell it.</p>
+    </article>
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/33290988/pexels-photo-33290988.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#8b0000"></div>
+      <div class="char-mono">03</div>
+      <h3>Berlin</h3>
+      <p class="char-role">The Showman</p>
+      <p class="char-desc">Cruel elegance wrapped in confidence. Believes style is its own kind of armor.</p>
+    </article>
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/18117018/pexels-photo-18117018.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#c41e2f"></div>
+      <div class="char-mono">04</div>
+      <h3>Nairobi</h3>
+      <p class="char-role">The Foreman</p>
+      <p class="char-desc">Runs the print floor like a general runs a front line. Fierce, funny, unshakeable.</p>
+    </article>
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/33290973/pexels-photo-33290973.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#d4af37"></div>
+      <div class="char-mono">05</div>
+      <h3>Rio</h3>
+      <p class="char-role">The Hacker</p>
+      <p class="char-desc">Young, brilliant, hopelessly in love with the wrong heist to fall in love during.</p>
+    </article>
+    <article class="char-card" data-tilt>
+      <div class="char-photo" style="background-image:url('https://images.pexels.com/photos/18116992/pexels-photo-18116992.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+      <div class="char-glow" style="--c:#8b0000"></div>
+      <div class="char-mono">06</div>
+      <h3>Lisbon</h3>
+      <p class="char-role">The Inspector</p>
+      <p class="char-desc">Once hunted the crew. Now she's the one drawing the map from the inside.</p>
+    </article>
+  </div>
+</section>
+
+<!-- HEIST PLAN -->
+<section id="plan" class="plan">
+  <div class="section-head">
+    <p class="eyebrow">03 / THE BLUEPRINT</p>
+    <h2>Every Great Heist Starts With a Drawing</h2>
+  </div>
+  <div class="plan-wrap graded-bg" style="background-image:url('https://images.pexels.com/photos/19882101/pexels-photo-19882101.jpeg?auto=compress&cs=tinysrgb&w=1600')">
+    <svg id="blueprintSvg" viewBox="0 0 900 500" role="img" aria-label="Animated heist blueprint diagram">
+      <defs>
+        <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+          <path d="M30 0H0V30" fill="none" stroke="rgba(212,175,55,0.08)" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="900" height="500" fill="url(#grid)"/>
+      <g class="bp-room" data-label="Perimeter">
+        <rect x="60" y="60" width="780" height="380" fill="none" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="6 4"/>
+      </g>
+      <g class="bp-room" data-label="Print Floor">
+        <rect x="120" y="120" width="300" height="220" fill="none" stroke="#c41e2f" stroke-width="1.5"/>
+        <text x="270" y="235" text-anchor="middle" class="bp-text">PRINT FLOOR</text>
+      </g>
+      <g class="bp-room" data-label="Vault">
+        <rect x="480" y="150" width="220" height="160" fill="none" stroke="#c41e2f" stroke-width="1.5"/>
+        <text x="590" y="235" text-anchor="middle" class="bp-text">VAULT</text>
+      </g>
+      <g class="bp-room" data-label="Tunnel">
+        <path d="M420 230 L480 230" stroke="#d4af37" stroke-width="2" stroke-dasharray="4 4" class="bp-tunnel"/>
+      </g>
+      <g class="bp-laser">
+        <line x1="740" y1="100" x2="740" y2="400" stroke="#ff2b3f" stroke-width="1" class="laser-line"/>
+        <line x1="60" y1="380" x2="840" y2="380" stroke="#ff2b3f" stroke-width="1" class="laser-line" style="animation-delay:.6s"/>
+      </g>
+      <circle class="bp-marker" cx="270" cy="180" r="5" fill="#d4af37"/>
+      <circle class="bp-marker" cx="590" cy="190" r="5" fill="#d4af37"/>
+    </svg>
+    <div class="plan-legend">
+      <div><span class="dot gold"></span> Structural boundary</div>
+      <div><span class="dot red"></span> Restricted zone</div>
+      <div><span class="dot laser"></span> Live security sweep</div>
+    </div>
+  </div>
+</section>
+
+<!-- MONEY RAIN -->
+<section id="moneyrain" class="moneyrain">
+  <canvas id="moneyCanvas"></canvas>
+  <div class="moneyrain-content">
+    <p class="eyebrow">04 / THE PRINT RUN</p>
+    <h2>2.4 Billion Euros, Printed From Nothing</h2>
+    <p class="mr-sub">Move your cursor through the vault.</p>
+  </div>
+</section>
+
+<!-- MASK GALLERY -->
+<section id="gallery" class="gallery">
+  <div class="section-head">
+    <p class="eyebrow">05 / THE MASK</p>
+    <h2>One Face, a Thousand Meanings</h2>
+  </div>
+  <div class="gallery-grid">
+    <button class="gallery-item photo-tile" data-idx="0" data-cursor="VIEW" aria-label="Open mask photo 1" style="background-image:url('https://images.pexels.com/photos/1097456/pexels-photo-1097456.jpeg?auto=compress&cs=tinysrgb&w=800')"></button>
+    <button class="gallery-item photo-tile tint-gold" data-idx="1" data-cursor="VIEW" aria-label="Open mask photo 2" style="background-image:url('https://images.pexels.com/photos/1480687/pexels-photo-1480687.jpeg?auto=compress&cs=tinysrgb&w=800')"></button>
+    <button class="gallery-item" data-idx="2" data-cursor="VIEW" aria-label="Open mask artwork 3"><svg viewBox="0 0 100 120" class="tint-red"><use href="#maskArt"/></svg></button>
+    <button class="gallery-item" data-idx="3" data-cursor="VIEW" aria-label="Open mask artwork 4"><svg viewBox="0 0 100 120" class="tint-mono"><use href="#maskArt"/></svg></button>
+  </div>
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="maskArt" viewBox="0 0 100 120">
+      <path d="M50 5C22 5 8 32 8 58c0 34 16 58 42 58s42-24 42-58C92 32 78 5 50 5Z" fill="#111" stroke="#d4af37" stroke-width="1.2"/>
+      <path d="M18 50c10-9 24-9 30 2" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+      <path d="M52 52c6-11 20-11 30-2" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+      <circle cx="30" cy="60" r="3.4" fill="#d4af37"/>
+      <circle cx="70" cy="60" r="3.4" fill="#d4af37"/>
+      <path d="M28 90c8 15 36 15 44 0" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+    </symbol>
+  </svg>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <svg viewBox="0 0 100 120" id="lightboxSvg"><use href="#maskArt"/></svg>
+  </div>
+</section>
+
+<!-- QUOTE GENERATOR -->
+<section class="quotes">
+  <p class="eyebrow center">06 / WORDS FROM THE VAULT</p>
+  <blockquote id="quoteText">"..."</blockquote>
+  <button id="newQuoteBtn" class="btn-outline" data-magnetic>Another Line</button>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat" data-count="2400000000"><span class="stat-num">0</span><p>Euros Printed</p></div>
+  <div class="stat" data-count="67"><span class="stat-num">0</span><p>Hostages, Day One</p></div>
+  <div class="stat" data-count="11"><span class="stat-num">0</span><p>Days at the Mint</p></div>
+  <div class="stat" data-count="8"><span class="stat-num">0</span><p>Original Crew</p></div>
+</section>
+
+<!-- WORLD MAP -->
+<section id="map" class="worldmap">
+  <div class="section-head">
+    <p class="eyebrow">07 / LOCATIONS</p>
+    <h2>Where the Resistance Was Filmed</h2>
+  </div>
+  <svg viewBox="0 0 800 400" class="map-svg" role="img" aria-label="Map of filming locations">
+    <rect width="800" height="400" fill="none"/>
+    <path d="M60 260 Q160 150 300 190 Q420 120 560 180 Q680 140 740 220 Q700 320 520 330 Q340 360 200 320 Q100 320 60 260Z" fill="#151515" stroke="#333" stroke-width="1"/>
+    <g class="map-marker" transform="translate(300,190)"><circle r="6"/><text x="12" y="4">Madrid</text></g>
+    <g class="map-marker" transform="translate(200,300)"><circle r="6"/><text x="12" y="4">Toledo</text></g>
+    <g class="map-marker" transform="translate(480,160)"><circle r="6"/><text x="12" y="4">Cáceres</text></g>
+    <g class="map-marker" transform="translate(560,240)"><circle r="6"/><text x="12" y="4">Valencia</text></g>
+  </svg>
+</section>
+
+<!-- BEHIND THE SCENES -->
+<section class="bts graded-bg" data-parallax="0.1" style="background-image:url('https://images.pexels.com/photos/6266770/pexels-photo-6266770.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="section-head">
+    <p class="eyebrow">08 / BEHIND THE SCENES</p>
+    <h2>Built Frame by Frame</h2>
+  </div>
+  <div class="bts-grid">
+    <article class="bts-card"><h3>The Costume</h3><p>Red became the loudest color on television by accident of budget and boldness.</p></article>
+    <article class="bts-card"><h3>The Song</h3><p>An old anti-fascist anthem became a global chant heard in stadiums and streets.</p></article>
+    <article class="bts-card"><h3>The Set</h3><p>A working print floor was built practically, down to the ink smell crew members mention in interviews.</p></article>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="awards graded-bg" data-parallax="0.1" style="background-image:url('https://images.pexels.com/photos/29336324/pexels-photo-29336324.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="section-head">
+    <p class="eyebrow">09 / RECOGNITION</p>
+    <h2>Celebrated Worldwide</h2>
+  </div>
+  <div class="awards-grid">
+    <div class="award-card"><div class="award-icon">&#9733;</div><h3>International Emmy</h3><p>Best Drama Series</p></div>
+    <div class="award-card"><div class="award-icon">&#9733;</div><h3>Most Watched</h3><p>Non-English series, global chart</p></div>
+    <div class="award-card"><div class="award-icon">&#9733;</div><h3>Cultural Icon</h3><p>Red jumpsuit & Dalí mask, worldwide</p></div>
+  </div>
+</section>
+
+<!-- FAN WALL -->
+<section class="fanwall">
+  <div class="section-head">
+    <p class="eyebrow">10 / THE RESISTANCE SPEAKS</p>
+    <h2>Fan Wall</h2>
+  </div>
+  <div class="fanwall-track">
+    <div class="fan-card">"I named my dog Bogotá." <span>— @rojotraje</span></div>
+    <div class="fan-card">"Still not over the Nairobi scene." <span>— @tokyoreal</span></div>
+    <div class="fan-card">"Bella Ciao lives rent-free in my head." <span>— @plandeoro</span></div>
+    <div class="fan-card">"The Professor's plans within plans within plans." <span>— @salva_dor</span></div>
+    <div class="fan-card">"Best heist ensemble ever written." <span>— @lacasafan</span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="section-head">
+    <p class="eyebrow">11 / FAQ</p>
+    <h2>Questions From the Crew</h2>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Is this an official website?</summary><p>No. This is an unofficial, non-commercial fan tribute built for love of the show. No official media is used.</p></details>
+    <details class="faq-item"><summary>Are the images official promotional art?</summary><p>No. Every visual here is original fan artwork built from scratch — silhouettes, line art, and generative graphics.</p></details>
+    <details class="faq-item"><summary>Can I reuse this project?</summary><p>Yes — see the LICENSE file. The code is open for reuse; the show's story and characters belong to their creators.</p></details>
+    <details class="faq-item"><summary>Who built this?</summary><p>An independent fan, for other fans, with no affiliation to the studio or streamer.</p></details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact graded-bg" data-parallax="0.1" style="background-image:url('https://images.pexels.com/photos/12651886/pexels-photo-12651886.jpeg?auto=compress&cs=tinysrgb&w=1920')">
+  <div class="section-head">
+    <p class="eyebrow">12 / JOIN THE RESISTANCE</p>
+    <h2>Send a Signal</h2>
+  </div>
+  <form id="contactForm" class="contact-form" novalidate>
+    <div class="field">
+      <input type="text" id="cf-name" name="name" placeholder=" " required>
+      <label for="cf-name">Your name</label>
+      <span class="err" data-err="name"></span>
+    </div>
+    <div class="field">
+      <input type="email" id="cf-email" name="email" placeholder=" " required>
+      <label for="cf-email">Email</label>
+      <span class="err" data-err="email"></span>
+    </div>
+    <div class="field">
+      <textarea id="cf-msg" name="message" rows="4" placeholder=" " required></textarea>
+      <label for="cf-msg">Your message</label>
+      <span class="err" data-err="message"></span>
+    </div>
+    <button type="submit" class="btn-magnetic" data-magnetic>Transmit</button>
+    <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-logo">LA RESISTENCIA</div>
+    <div class="footer-social" aria-label="Social links">
+      <a href="#" aria-label="Twitter">X</a>
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="YouTube">YT</a>
+    </div>
+  </div>
+  <p class="footer-note">Unofficial fan tribute. Not affiliated with Netflix or the original production. All original artwork &amp; code &copy; <span id="year"></span> Fan Tribute Project.</p>
+</footer>
+
+<!-- Libraries (CDN) -->
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
